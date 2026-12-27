@@ -9,6 +9,7 @@
   --musik: #fbbf24;
   --deutsch: #fb7185;
   --mathe: #2dd4bf;
+  --lehrkraefte: #a78bfa;
   --sans: system-ui, -apple-system, "Segoe UI Variable Display", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --radius: 18px;
   /* Für die Impressum-Seite */
@@ -42,6 +43,7 @@ body {
 .t-musik { --c: var(--musik); }
 .t-deutsch { --c: var(--deutsch); }
 .t-mathe { --c: var(--mathe); }
+.t-lehrkraefte { --c: var(--lehrkraefte); }
 
 /* ---------- Hero ---------- */
 .hero {
